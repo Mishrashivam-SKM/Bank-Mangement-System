@@ -1,0 +1,18 @@
+[
+    {
+        "name": "alex",
+        "age": 19,
+        "email": "asg@gmail.com",
+        "pin": 1234,
+        "accountNo": 123,
+        "balance": 0
+    },
+    {
+        "name": "alex",
+        "age": 19,
+        "email": "alex@gmail.com",
+        "pin": "1234",
+        "accountNo": "9&I8Z6O",
+        "balance": 0
+    }
+]
